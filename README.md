@@ -13,7 +13,7 @@ I build backend systems and AI products end to end: APIs with real auth and test
 | Project | What it is | Stack |
 |---|---|---|
 | [AgentArora](https://github.com/Amartya2005/AgentArora) | Privacy-first browser agent for Smart India Hackathon 2026: redacts personal data locally before any reasoning model sees the page. 5 frozen JSON module contracts, 134 tests. | Python, Chrome MV3, JSON Schema |
-| [CCMS](https://github.com/Amartya2005/AI-Based-Complaint-and-Management-System) | Complaint classification & management platform: ML classifier + local-LLM routing, RS256 JWT, per-ticket encryption, rate limiting, 195 tests in CI. Team lead. | FastAPI, React, MySQL, Redis, Docker, scikit-learn |
+| [CCMS](https://github.com/Amartya2005/AI-Based-Complaint-and-Management-System) | Complaint classification & management platform: ML classifier + local-LLM routing, RS256 JWT, per-ticket encryption, rate limiting, automated tests in GitHub Actions CI. Team lead. | FastAPI, React, MySQL, Redis, Docker, scikit-learn |
 | [EPL 2025-26 Analytics](https://github.com/Amartya2005/EPL_2026_predictor) | Leakage-checked match prediction with chronological Elo and XGBoost, [live](https://epl-2026-predictor.vercel.app) as a 10-page dashboard. | Python, XGBoost, SHAP, Streamlit |
 | [Lead Outreach Agent](https://github.com/Amartya2005/Lead-Generation) | Multi-agent LangGraph pipeline that researches, qualifies and drafts outreach, with a human approval step before anything is sent. | Python, LangGraph, Gemini/Groq/Ollama |
 | [Agent Dev Orchestrator](https://github.com/Amartya2005/Agent-orchestrator) | Cost-aware multi-agent dev orchestrator: planner, coder, independent reviewer and verifier with human approval gates. | Python, LangGraph, Pydantic |
